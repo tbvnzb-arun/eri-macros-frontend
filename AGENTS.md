@@ -8,19 +8,29 @@
 - Keep every design element responsive by following CUBE CSS Methodology
 - For pictures, for the time being use unsplash api to load images of required sizes.
 - For content, go through the content reference website erimacros.com.
+- For every transition and animation, keep it exactly like it is in deltacafes.com
 
 ### Technologies To Be Used
+
 - Front end - HTML5, CSS3, JS (no libraries or frameworks)
 - Back end - php, mysql
 
-Backend does not needs to be developed at the moment. We will design every page first. 
+- Keep one base css file to load all of the variables and color schemes and fonts.
+- Keep another css file to do the stylings.
+- All of the developments, should be done in folder hierarchy.
+- All front-end files, should go in ./front-end
+- All html files should go in ./front-end/pages
+- All css files should go in ./front-end/styles
+- All script files should go in ./front-end/scripts
+- Keep separate script files, for network requests and styling.
+
+Backend does not needs to be developed at the moment. We will design every page first.
 
 ## Landing Page Design Rules
 
-- Keep the menu exactly like that of the delta cafe reference website. The menu options should link to our pages present in the main README file. The logo (present in the ./assets folder) should be used. In desktop, the logo is in the middle and the options on either end, we will follow the same design principle. On mobile, it folds into a hamburger menu, we will keep the transitions as it is. It also incudes, background-blur, we will use that as well to create glass-morphism. We will keep the menu as sticky header like it is there. The hover effects should remain intact, use necessary icons.  
+- Follow the Delta Cafés menu layout and interaction style. Link menu options to the pages listed in the main README. Use the supplied logo from `./assets` without recoloring it. On desktop, center the logo and place navigation groups on both sides. Give the left navigation group, logo/wordmark, and right navigation group separate rounded surfaces with a transparent background and `backdrop-filter: blur(...)`; do not add a tinted fill, fixed scroll-state fill, or one large rectangular background behind the header. Keep the header sticky and match the reference hover and menu transitions. On mobile, show a hamburger menu and align the smaller logo mark with the “Eri Macros” wordmark on the left; keep the hamburger on the right and preserve the reference menu transitions and transparent background blur.
 - The footer will also follow the exact same design principle as that has been used by delta cafe.
-- Hero Section should follow the same design principles as that of delta cafe. Except instead of the videos, there are going to be a number of still images(for the time being keep 4), on load, the image will keep zooming in, and suddenly fade into a new image, which will again start the cycle of zooming in, and then another, in this way it will keep moving in a cycle. The bottom timeline of videos, as it is present should not be there, instead just keep the heading. Then on the right side, the product section should be exact replica. Besides the sustainability page motif and about us page motif. These two should be present. 
-- Marquee Section of Products as it is on the delta cafe website should also follow the same here. 
+- The hero should follow Delta Cafés’ image-led composition and be exactly `100vh` tall. Use four still images in a continuous breathing sequence: the first image scales up, the next starts at that exact ending scale and scales back down, then the next alternates direction. Crossfade at the handoff while preserving the scale between images to avoid a visible jump. Do not add the reference site's video timeline. Keep the heading and a compact featured product card on the right.
+- Build the product marquee from square Unsplash image cards. Keep it moving continuously with the reference-like smooth transitions and pause on hover. Do not show “Drag to explore” or other drag instructions.
 
-
-
+For the landing page, develop only the header, hero, product marquee, and footer. Do not add the about/story or sustainability motifs to the landing page unless the scope is explicitly changed.
