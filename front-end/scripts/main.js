@@ -82,3 +82,30 @@ if (marquee && track) {
   marquee.addEventListener('pointerup', finishDrag);
   marquee.addEventListener('pointercancel', finishDrag);
 }
+
+const journey = document.querySelector('[data-journey]');
+if (journey) {
+  const journeyPaths = [...journey.querySelectorAll('[data-draw-path]')];
+  journeyPaths.forEach((path) => {
+    const length = path.getTotalLength();
+    path.style.strokeDasharray = `${length}`;
+    path.style.strokeDashoffset = `${length}`;
+  });
+
+  const revealJourney = () => {
+    journey.classList.add('is-visible');
+    journeyPaths.forEach((path) => { path.style.strokeDashoffset = '0'; });
+  };
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+    revealJourney();
+  } else {
+    const journeyObserver = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        revealJourney();
+        journeyObserver.disconnect();
+      }
+    }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+    journeyObserver.observe(journey);
+  }
+}
