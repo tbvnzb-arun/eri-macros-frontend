@@ -2,9 +2,9 @@
 
 ## Color Palette
 
-- Background: #F5F2FE9
-- Headings: #244C3B
-- Buttons: #244C3B with #FFF text
+- Background: #F5F2FE
+- Headings: #800020
+- Buttons: #800020 with #FFF text
 - Cards: #DCE7DF
 - Highlights: #D5B77A
 - Body Text: #29332E
