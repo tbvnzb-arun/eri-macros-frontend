@@ -1,4 +1,4 @@
-﻿/* Composition and components; utility choices follow CUBE CSS. */
+/* Composition and components; utility choices follow CUBE CSS. */
 .wrapper {
     width: min(100% - 2 * var(--space-l), 1440px);
     margin-inline: auto;
